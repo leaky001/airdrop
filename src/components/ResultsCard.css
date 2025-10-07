@@ -1,0 +1,136 @@
+/* ResultsCard Component Styles */
+
+.results-card {
+    animation: slideIn 0.5s ease-out;
+}
+
+.success-card {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+.success-card h3 {
+    color: white;
+    margin-bottom: 16px;
+    font-size: 1.5rem;
+}
+
+.success-card .amount {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.error-card {
+    background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+    color: white;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+.error-card h3 {
+    color: white;
+    margin-bottom: 16px;
+}
+
+/* Proof Display */
+.proof-section {
+    background: #f8fafc;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.proof-section h4 {
+    margin-bottom: 12px;
+    color: #2d3748;
+}
+
+.proof-display {
+    background: #2d3748;
+    color: #e2e8f0;
+    padding: 16px;
+    border-radius: 8px;
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+    font-size: 0.9rem;
+    word-break: break-all;
+    margin-bottom: 12px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.copy-button {
+    background: #4a5568;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.copy-button:hover {
+    background: #2d3748;
+}
+
+.copy-button.copied {
+    background: #10b981;
+}
+
+/* Merkle Root Display */
+.merkle-root {
+    background: #edf2f7;
+    border-radius: 8px;
+    padding: 16px;
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+    font-size: 0.9rem;
+    word-break: break-all;
+    margin: 16px 0;
+}
+
+/* Claim Button */
+.claim-button {
+    background: #cbd5e0;
+    color: #4a5568;
+    border: none;
+    padding: 16px 32px;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: not-allowed;
+    width: 100%;
+    margin-top: 20px;
+    position: relative;
+}
+
+.claim-button::after {
+    content: "Demo only - No blockchain interaction";
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #2d3748;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    white-space: nowrap;
+}
+
+.claim-button:hover::after {
+    opacity: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .proof-display {
+        font-size: 0.8rem;
+    }
+}
